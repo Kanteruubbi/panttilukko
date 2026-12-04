@@ -2348,37 +2348,58 @@
  "ciks_updated": "2026-12-03T20:02:25.261569+00:00",
  "initialized": true,
  "last_inactive_check": "2026-12-03T20:04:32.844040+00:00",
- "news_seen": {
-  "CBMipAFBVV95cUxQZUdNRlBHZUQyenlJa0Fsa2hXeFNXVHBUZ2dIbjRGVTdFSHJadDBWeWNzbWpLVW5lQzNrYlVFSThGejFmUUxickQzdWdkOGk2dUtEUl9Ibzg1N1hIaUU5LVRGSWlqdU9UZ3FUVnF6eXJqTURJZ0N5MmFmWTV4b0hvUV96RldpTTBSeU80dUdHOGZHN2M3UkQzM21qOUFqVnBsZncwZw": "2026-11-19",
-  "t:brookfield s catalytic transition fund reports 2 65b sold to 29 investors in reg d amendment brookfield oaktree wealth s": "2026-11-19"
- },
+ "news_seen": {},
  "pct": {
+  "BATTALION OIL CORP": {
+   "date": "2026-12-03",
+   "pct": 19.13
+  },
   "IONIC DIGITAL INC.": {
-   "date": "2026-11-13",
+   "date": "2026-12-03",
    "pct": 7.72
   },
   "ITG, INC./DE/": {
-   "date": "2026-11-13",
-   "pct": 81.93
+   "date": "2026-12-03",
+   "pct": 81.91
   },
   "MAGNACHIP SEMICONDUCTOR CORP": {
    "date": "2026-11-13",
    "pct": 3.94
   },
   "MATTHEWS INTERNATIONAL CORP": {
-   "date": "2026-10-20",
+   "date": "2026-12-03",
    "pct": 9.68
+  },
+  "MAYFAIR GOLD CORP.": {
+   "date": "2026-12-03",
+   "pct": 8.55
+  },
+  "OAKTREE ACQUISITION CORP. III LIFE SCIENCES": {
+   "date": "2026-12-03",
+   "pct": 41.15
+  },
+  "OAKTREE GARDENS OLP, LLC": {
+   "date": "2026-12-03",
+   "pct": 100.0
+  },
+  "OAKTREE SPECIALTY LENDING CORP": {
+   "date": "2026-12-03",
+   "pct": 8.94
   },
   "QUANTUM CORP /DE/": {
    "date": "2026-11-13",
    "pct": 2.29
   },
   "QVC GROUP, INC.": {
-   "date": "2026-11-13",
+   "date": "2026-12-03",
    "pct": 14.41
   },
+  "RICE ACQUISITION CORP 3": {
+   "date": "2026-12-03",
+   "pct": 8.02
+  },
   "TELEPHONE & DATA SYSTEMS INC /DE/": {
-   "date": "2026-11-13",
+   "date": "2026-12-03",
    "pct": 6.73
   },
   "TORM PLC": {
@@ -2394,9 +2415,21 @@
   "0001140361-26-043865": "2026-11-13",
   "0001140361-26-043866": "2026-11-13",
   "0001140361-26-043867": "2026-11-13",
+  "0001140361-26-046858": "2026-12-03",
+  "0001140361-26-046859": "2026-12-03",
+  "0001140361-26-046860": "2026-12-03",
+  "0001140361-26-046861": "2026-12-03",
+  "0001140361-26-046862": "2026-12-03",
+  "0001140361-26-046864": "2026-12-03",
+  "0001140361-26-046866": "2026-12-03",
+  "0001140361-26-046890": "2026-12-03",
   "0001193125-26-428770": "2026-10-22",
   "0001193125-26-430503": "2026-10-23",
   "0001193125-26-473371": "2026-11-24",
+  "0001193125-26-487324": "2026-12-03",
+  "0001193125-26-487325": "2026-12-03",
+  "0001193125-26-487515": "2026-12-03",
+  "0001193125-26-487571": "2026-12-03",
   "0001446580-26-000108": "2026-11-16",
   "0001507645-26-000004": "2026-11-17",
   "0001612163-26-000014": "2026-11-17",
