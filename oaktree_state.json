@@ -1701,7 +1701,7 @@
    "name": "PE Premier Oaktree Special Situations Fund III Onshore Feeder L.P."
   },
   "1973672": {
-   "active": false,
+   "active": true,
    "name": "Oaktree Gardens OLP SPV, L.P."
   },
   "1974793": {
@@ -2328,6 +2328,14 @@
    "active": true,
    "name": "Oaktree Decker Investment, L.P."
   },
+  "2153798": {
+   "active": true,
+   "name": "Oaktree Wave Hill Holdings (Parallel), L.P."
+  },
+  "2153800": {
+   "active": true,
+   "name": "Oaktree Wave Hill Holdings, L.P."
+  },
   "943457": {
    "active": false,
    "name": "OAKTREE CAPITAL MANAGEMENT LLC                          /ADV"
@@ -2345,10 +2353,13 @@
    "name": "OAKTREE CAPITAL MANAGEMENT LP"
   }
  },
- "ciks_updated": "2026-12-03T20:02:25.261569+00:00",
+ "ciks_updated": "2026-12-10T21:31:10.924023+00:00",
  "initialized": true,
  "last_inactive_check": "2026-12-10T05:51:03.537410+00:00",
- "news_seen": {},
+ "news_seen": {
+  "CBMiqwFBVV95cUxNdjBNQjZWUnloTm1ONzNVZnpXd0VjSUhrMnNraXJPMkR1NVdITXIwOG96WjF1ZDF2ZFhUbmF1RlFUYVF1SUhjX1RHSGhhMjZzWTlYSHMtS3FkV3ZGZ0k1WFFBZW9KSkhlQUxTSlVYWUFKQkstdHFjWTd6R19QMkJWdTVBR091UGdwVWVWN1lhMDVuelRVR1pZVzNJc0dWZXlKOHY2T1NnOEgtVlU": "2026-12-10",
+  "t:fiber crews and oaktree s class b december 27": "2026-12-10"
+ },
  "pct": {
   "BATTALION OIL CORP": {
    "date": "2026-12-03",
