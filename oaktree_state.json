@@ -1953,7 +1953,7 @@
    "name": "Oaktree Lending Partners, L.P."
   },
   "2000281": {
-   "active": true,
+   "active": false,
    "name": "Oaktree Lending Partners (Unlevered) Feeder, L.P."
   },
   "2002389": {
@@ -2336,6 +2336,14 @@
    "active": true,
    "name": "Oaktree Wave Hill Holdings, L.P."
   },
+  "2168660": {
+   "active": true,
+   "name": "Oaktree Vouvray (Feeder) Fund, L.P."
+  },
+  "2168661": {
+   "active": true,
+   "name": "Oaktree Vouvray (Cayman) Fund, L.P."
+  },
   "943457": {
    "active": false,
    "name": "OAKTREE CAPITAL MANAGEMENT LLC                          /ADV"
@@ -2353,7 +2361,7 @@
    "name": "OAKTREE CAPITAL MANAGEMENT LP"
   }
  },
- "ciks_updated": "2026-12-10T21:31:10.924023+00:00",
+ "ciks_updated": "2026-12-17T23:54:15.451709+00:00",
  "initialized": true,
  "last_inactive_check": "2026-12-17T16:10:14.424368+00:00",
  "news_seen": {
